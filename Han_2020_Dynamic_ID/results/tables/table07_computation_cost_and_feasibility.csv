@@ -1,0 +1,6 @@
+Method,computation_time_s,iterations_L1,iterations_L2,iterations_L3,guaranteed_LMI_feasible,min_LMI_eigenvalue,pi_RMSE_vs_truth,alpha_MAE_vs_truth,clean_val_torque_RMS_excl_low_vel
+Method 1,2.364,105,10,1,False,,4.00817,0.40662,1.11062
+Method 2,27.539,797,91,11,False,,0.0661,0.00846,0.07736
+Method 3,9.534,283,24,3,False,,0.13039,0.01988,0.08427
+Method 4,39.307,816,93,11,True,1e-05,0.06661,0.00951,0.07181
+Method 2 + BPFC,27.765,797,91,11,True,1e-05,0.06618,0.00846,0.07198
