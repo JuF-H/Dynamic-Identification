@@ -1,0 +1,6 @@
+# External & Built-in Algorithm Adapter Modules
+# Modules listed here are automatically imported on startup; any class decorated with
+# @register_algorithm becomes available in the Web Benchmark Platform.
+external_modules:
+  - "Han_2020_Dynamic_ID.src.unified_adapter"
+  - "Ahmadieh_2023_Static_Friction.src.unified_adapter"

@@ -1,0 +1,100 @@
+schema_version: "1.0"
+robot_id: "ur5_standard"
+robot_name: "Universal Robots UR5 (6-DoF Collaborative Arm)"
+description: "UR5 collaborative robot from Ahmadieh Khanesar et al. (IEEE TIM 2023), Standard DH convention."
+dof: 6
+dh_convention: "standard"
+sampling_rate_hz: 125.0
+gravity_vec_mps2: [0.0, 0.0, -9.81]
+
+dh_parameters:
+  - joint: 1
+    name: "shoulder_pan_joint"
+    alpha_rad: 1.5707963267948966
+    a_m: 0.0
+    d_m: 0.08916
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 2
+    name: "shoulder_lift_joint"
+    alpha_rad: 0.0
+    a_m: -0.425
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 3
+    name: "elbow_joint"
+    alpha_rad: 0.0
+    a_m: -0.392
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 4
+    name: "wrist_1_joint"
+    alpha_rad: 1.5707963267948966
+    a_m: 0.0
+    d_m: 0.10915
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 5
+    name: "wrist_2_joint"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.0
+    d_m: 0.09465
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 6
+    name: "wrist_3_joint"
+    alpha_rad: 0.0
+    a_m: 0.0
+    d_m: 0.0823
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+
+drive_parameters:
+  mode: "quadratic_polynomial"
+  motor_gain_nm_per_a: [0.14, 0.185, 0.15, 0.085, 0.085, 0.080]
+  gear_ratio: [100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+  k1_nm_per_a: [14.0, 18.5, 15.0, 8.5, 8.5, 8.0]
+  k2_nm_per_a2: [0.45, 0.75, 0.55, 0.30, 0.30, 0.25]
+  k0_nm: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+joint_limits:
+  q_min_rad: [-6.2831853, -6.2831853, -3.1415927, -6.2831853, -6.2831853, -6.2831853]
+  q_max_rad: [6.2831853, 6.2831853, 3.1415927, 6.2831853, 6.2831853, 6.2831853]
+  dq_max_rad_s: [3.14, 3.14, 3.14, 3.14, 3.14, 3.14]
+  ddq_max_rad_s2: [10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+nominal_inertials:
+  has_prior: true
+  links:
+    - link: 1
+      mass_kg: 3.7
+      com_m: [0.0, -0.02, 0.0]
+      inertia_origin_kgm2: [0.010, 0.0, 0.0, 0.010, 0.0, 0.007]
+      rotor_inertia_kgm2: 0.10
+    - link: 2
+      mass_kg: 8.393
+      com_m: [0.21, 0.0, 0.11]
+      inertia_origin_kgm2: [0.226, 0.0, 0.0, 0.226, 0.0, 0.015]
+      rotor_inertia_kgm2: 0.20
+    - link: 3
+      mass_kg: 2.275
+      com_m: [0.19, 0.0, 0.02]
+      inertia_origin_kgm2: [0.049, 0.0, 0.0, 0.049, 0.0, 0.004]
+      rotor_inertia_kgm2: 0.10
+    - link: 4
+      mass_kg: 1.219
+      com_m: [0.0, 0.0, 0.02]
+      inertia_origin_kgm2: [0.003, 0.0, 0.0, 0.003, 0.0, 0.002]
+      rotor_inertia_kgm2: 0.05
+    - link: 5
+      mass_kg: 1.219
+      com_m: [0.0, -0.01, 0.02]
+      inertia_origin_kgm2: [0.003, 0.0, 0.0, 0.003, 0.0, 0.002]
+      rotor_inertia_kgm2: 0.05
+    - link: 6
+      mass_kg: 0.1879
+      com_m: [0.0, 0.0, -0.02]
+      inertia_origin_kgm2: [0.0002, 0.0, 0.0, 0.0002, 0.0, 0.0002]
+      rotor_inertia_kgm2: 0.02

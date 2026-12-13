@@ -1,0 +1,100 @@
+schema_version: "1.0"
+robot_id: "custom_lab_robot_6dof"
+robot_name: "Custom Lab 6-DoF Robot (Editable Template)"
+description: "Editable template for custom laboratory manipulators. Modify DH and drive coefficients in Web UI and save as a new profile."
+dof: 6
+dh_convention: "modified"
+sampling_rate_hz: 1000.0
+gravity_vec_mps2: [0.0, 0.0, -9.81]
+
+dh_parameters:
+  - joint: 1
+    name: "lab_joint_1"
+    alpha_rad: 0.0
+    a_m: 0.0
+    d_m: 0.350
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 2
+    name: "lab_joint_2"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.080
+    d_m: 0.0
+    theta_offset_rad: -1.5707963267948966
+    joint_type: "revolute"
+  - joint: 3
+    name: "lab_joint_3"
+    alpha_rad: 0.0
+    a_m: 0.300
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 4
+    name: "lab_joint_4"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.090
+    d_m: 0.320
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 5
+    name: "lab_joint_5"
+    alpha_rad: 1.5707963267948966
+    a_m: 0.0
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 6
+    name: "lab_joint_6"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.0
+    d_m: 0.080
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+
+drive_parameters:
+  mode: "linear_gain_gear"
+  motor_gain_nm_per_a: [1.20, 1.20, 0.95, 0.55, 0.55, 0.40]
+  gear_ratio: [101.0, 101.0, 101.0, 81.0, 81.0, 51.0]
+  k1_nm_per_a: [121.2, 121.2, 95.95, 44.55, 44.55, 20.40]
+  k2_nm_per_a2: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  k0_nm: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+joint_limits:
+  q_min_rad: [-2.967, -2.094, -2.443, -3.142, -2.094, -6.283]
+  q_max_rad: [2.967, 2.094, 2.443, 3.142, 2.094, 6.283]
+  dq_max_rad_s: [3.0, 3.0, 3.5, 4.0, 4.0, 5.0]
+  ddq_max_rad_s2: [10.0, 10.0, 12.0, 15.0, 15.0, 18.0]
+
+nominal_inertials:
+  has_prior: false
+  links:
+    - link: 1
+      mass_kg: 4.5
+      com_m: [0.0, 0.0, 0.0]
+      inertia_origin_kgm2: [0.02, 0.0, 0.0, 0.02, 0.0, 0.02]
+      rotor_inertia_kgm2: 0.5
+    - link: 2
+      mass_kg: 6.0
+      com_m: [0.15, 0.0, 0.0]
+      inertia_origin_kgm2: [0.05, 0.0, 0.0, 0.08, 0.0, 0.08]
+      rotor_inertia_kgm2: 0.5
+    - link: 3
+      mass_kg: 3.2
+      com_m: [0.05, 0.0, 0.04]
+      inertia_origin_kgm2: [0.02, 0.0, 0.0, 0.03, 0.0, 0.02]
+      rotor_inertia_kgm2: 0.4
+    - link: 4
+      mass_kg: 1.8
+      com_m: [0.0, 0.0, 0.08]
+      inertia_origin_kgm2: [0.01, 0.0, 0.0, 0.01, 0.0, 0.006]
+      rotor_inertia_kgm2: 0.15
+    - link: 5
+      mass_kg: 1.1
+      com_m: [0.0, 0.0, 0.02]
+      inertia_origin_kgm2: [0.004, 0.0, 0.0, 0.004, 0.0, 0.003]
+      rotor_inertia_kgm2: 0.10
+    - link: 6
+      mass_kg: 0.4
+      com_m: [0.0, 0.0, 0.01]
+      inertia_origin_kgm2: [0.001, 0.0, 0.0, 0.001, 0.0, 0.001]
+      rotor_inertia_kgm2: 0.05

@@ -1,0 +1,100 @@
+schema_version: "1.0"
+robot_id: "foxbot_a05_2"
+robot_name: "Foxbot A-05-2 (6-DoF Industrial Arm)"
+description: "6-DoF geared industrial manipulator from Han et al. (IEEE T-RO 2020), Modified DH (Craig convention)."
+dof: 6
+dh_convention: "modified"
+sampling_rate_hz: 1000.0
+gravity_vec_mps2: [0.0, 0.0, -9.81]
+
+dh_parameters:
+  - joint: 1
+    name: "joint_1"
+    alpha_rad: 0.0
+    a_m: 0.0
+    d_m: 0.360
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 2
+    name: "joint_2"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.075
+    d_m: 0.0
+    theta_offset_rad: -1.5707963267948966
+    joint_type: "revolute"
+  - joint: 3
+    name: "joint_3"
+    alpha_rad: 0.0
+    a_m: 0.270
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 4
+    name: "joint_4"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.110
+    d_m: 0.306
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 5
+    name: "joint_5"
+    alpha_rad: 1.5707963267948966
+    a_m: 0.0
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+  - joint: 6
+    name: "joint_6"
+    alpha_rad: -1.5707963267948966
+    a_m: 0.0
+    d_m: 0.0
+    theta_offset_rad: 0.0
+    joint_type: "revolute"
+
+drive_parameters:
+  mode: "linear_gain_gear"
+  motor_gain_nm_per_a: [4.75, 4.75, 4.75, 1.1875, 1.1875, 1.1875]
+  gear_ratio: [120.0, 120.0, 120.0, 80.0, 80.0, 50.0]
+  k1_nm_per_a: [570.0, 570.0, 570.0, 95.0, 95.0, 59.375]
+  k2_nm_per_a2: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  k0_nm: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+joint_limits:
+  q_min_rad: [-2.60, -1.65, -2.00, -2.70, -1.85, -3.00]
+  q_max_rad: [2.60, 1.65, 2.00, 2.70, 1.85, 3.00]
+  dq_max_rad_s: [3.00, 3.00, 3.20, 3.80, 3.80, 4.50]
+  ddq_max_rad_s2: [8.00, 8.00, 9.00, 11.0, 11.0, 14.0]
+
+nominal_inertials:
+  has_prior: false
+  links:
+    - link: 1
+      mass_kg: 5.5
+      com_m: [0.0, 0.0, -0.05]
+      inertia_origin_kgm2: [0.04, 0.0, 0.0, 0.04, 0.0, 0.03]
+      rotor_inertia_kgm2: 1.5
+    - link: 2
+      mass_kg: 6.2
+      com_m: [0.12, 0.0, 0.0]
+      inertia_origin_kgm2: [0.05, 0.0, 0.0, 0.12, 0.0, 0.12]
+      rotor_inertia_kgm2: 1.5
+    - link: 3
+      mass_kg: 3.8
+      com_m: [0.04, 0.0, 0.05]
+      inertia_origin_kgm2: [0.03, 0.0, 0.0, 0.04, 0.0, 0.03]
+      rotor_inertia_kgm2: 1.4
+    - link: 4
+      mass_kg: 2.1
+      com_m: [0.0, 0.0, 0.10]
+      inertia_origin_kgm2: [0.015, 0.0, 0.0, 0.015, 0.0, 0.008]
+      rotor_inertia_kgm2: 0.26
+    - link: 5
+      mass_kg: 1.2
+      com_m: [0.0, 0.0, 0.02]
+      inertia_origin_kgm2: [0.005, 0.0, 0.0, 0.005, 0.0, 0.004]
+      rotor_inertia_kgm2: 0.18
+    - link: 6
+      mass_kg: 0.5
+      com_m: [0.0, 0.0, 0.01]
+      inertia_origin_kgm2: [0.001, 0.0, 0.0, 0.001, 0.0, 0.001]
+      rotor_inertia_kgm2: 0.06
