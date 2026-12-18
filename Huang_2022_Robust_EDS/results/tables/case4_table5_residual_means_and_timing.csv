@@ -1,0 +1,5 @@
+Method,Joint_1_MeanRes_Nm,Joint_2_MeanRes_Nm,Joint_3_MeanRes_Nm,Joint_4_MeanRes_Nm,Joint_5_MeanRes_Nm,Joint_6_MeanRes_Nm,Joint4_RMSE_Nm,Step_Time_us
+RSIH (Analytical),-1.7314,1.3889,0.6647,-0.1664,-0.0173,0.0200,1.667,0.30
+ComRSIH (D=60),-0.1591,0.1102,-0.0234,-0.0342,0.0143,0.0032,1.539,808.77
+Pure I-SSGPR (D=60),-0.0121,-0.2211,-0.0644,-0.0148,0.0301,0.0060,1.638,799.88
+Pure I-SSGPR (D=200),-0.0180,-0.2021,-0.0849,-0.0060,0.0108,0.0080,1.621,2993.32
