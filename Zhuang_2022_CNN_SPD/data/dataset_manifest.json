@@ -1,0 +1,17 @@
+{
+  "source": "synthetic",
+  "mode": "full",
+  "files": {
+    "rbd_id_traj.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\rbd_id_traj.csv",
+    "cnn_train_spliced.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\cnn_train_spliced.csv",
+    "test_low_speed.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\test_low_speed.csv",
+    "test_medium_speed.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\test_medium_speed.csv",
+    "test_high_speed.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\test_high_speed.csv",
+    "payload_0.568kg_15s.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\payload_0.568kg_15s.csv",
+    "payload_0.568kg_30s.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\payload_0.568kg_30s.csv",
+    "payload_0.568kg_60s.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\payload_0.568kg_60s.csv",
+    "payload_1.581kg_15s.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\payload_1.581kg_15s.csv",
+    "payload_1.581kg_30s.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\payload_1.581kg_30s.csv",
+    "payload_1.581kg_60s.csv": "D:\\Users\\HJ\\Documents\\my_workspace\\Dynamic Identification\\Zhuang_2022_CNN_SPD\\data\\synthetic\\payload_1.581kg_60s.csv"
+  }
+}
